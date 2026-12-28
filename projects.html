@@ -119,6 +119,92 @@
 
     <section class="section">
       <div class="project">
+        <h2>3D Print Strength Study: A Designed Experiment</h2>
+        <div class="project-meta">Statistical Decision-Making &amp; Quality Control (IME 3326) &middot; Cal Poly SLO &middot; Team of 4 &middot; Fall 2026</div>
+
+        <p>
+          Do print orientation and layer height change how strong and stiff a 3D-printed bar is? Our team
+          tested it with a two-factor, two-level experiment. I worked on the experiment design, printing,
+          bend and tensile testing, and the ANOVA.
+        </p>
+
+        <h3>The method</h3>
+        <ul class="bullets">
+          <li>Printed 16 rectangular bars across two orientations (longitudinal, transverse) and two layer
+          heights (0.08 mm, 0.28 mm).</li>
+          <li>Measured bending deflection under a fixed 1,074 g load on 8 bars.</li>
+          <li>Pulled the other 8 to failure on a Shimadzu tensile tester.</li>
+          <li>Ran two-way ANOVA on both responses and checked residual normality.</li>
+        </ul>
+
+        <h3>Results</h3>
+        <div class="stat-row">
+          <div class="stat"><span class="num">~2.7&times;</span><span class="label">stronger in tension: longitudinal vs. transverse</span></div>
+          <div class="stat"><span class="num">p = 0.001</span><span class="label">effect of print orientation on peak stress</span></div>
+          <div class="stat"><span class="num">p = 0.045</span><span class="label">orientation and layer height interaction</span></div>
+        </div>
+
+        <figure>
+          <img src="assets/print-strength-interaction.png" alt="Line chart of mean peak tensile stress. Longitudinal bars rise from 21.0 to 25.4 MPa as layer height goes from 0.08 to 0.28 mm, while transverse bars fall from 10.6 to 6.6 MPa.">
+        </figure>
+
+        <p>
+          Thicker layers weakened transverse bars but not longitudinal ones. Bending deflection showed no
+          statistically significant effect.
+        </p>
+
+        <h3>Limitations</h3>
+        <p>
+          The sample was small (two bars per condition per test, and one tensile bar was excluded after it
+          slipped in the grips). Next time I would size the sample with a power analysis and use dog-bone
+          specimens.
+        </p>
+
+        <p class="project-meta" style="margin-top:20px;">Methods and tools: Design of experiments &middot; Two-way ANOVA &middot; Tensile testing &middot; 3D printing &middot; Bluebeam Revu</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="project">
+        <h2>NYC Motor Vehicle Collision Analysis</h2>
+        <div class="project-meta">Data Analytics &amp; Database Management (IME 2212) &middot; Cal Poly SLO &middot; Team of 3 &middot; Fall 2026</div>
+
+        <p>
+          Where, when, and why do crashes happen in New York City, and who gets hurt? We built a database
+          from NYC Open Data to find out. I worked on data cleaning and the database, SQL queries, charts
+          and maps, and the final report and presentation.
+        </p>
+
+        <h3>What we built</h3>
+        <ul class="bullets">
+          <li>A three-table SQLite database (crashes, vehicles, people) covering January 2025: 6,482
+          crashes, 12,830 vehicles, and 22,165 people.</li>
+          <li>Cleaning steps for missing values, malformed zip codes, invalid ages, and out-of-city
+          coordinates.</li>
+          <li>SQL analysis with joins and subqueries, visualized in Python.</li>
+        </ul>
+
+        <h3>Findings</h3>
+        <div class="stat-row">
+          <div class="stat"><span class="num">63%</span><span class="label">of crashes with a recorded borough were in Brooklyn or Queens</span></div>
+          <div class="stat"><span class="num">11 of 16</span><span class="label">people killed were pedestrians</span></div>
+          <div class="stat"><span class="num">77%</span><span class="label">of bikes in crashes had a rider hurt, vs. 19% of sedans with an occupant hurt</span></div>
+        </div>
+
+        <figure>
+          <img src="assets/nyc-vehicle-type-injuries.png" alt="Bar chart of the share of vehicles with an injured or killed occupant by vehicle type. Bikes, e-scooters, mopeds and e-bikes are near 70 percent or higher; enclosed vehicles are under 20 percent.">
+        </figure>
+
+        <p>
+          The data covers one month and only police-reported crashes, so it can't show seasonal trends.
+        </p>
+
+        <p class="project-meta" style="margin-top:20px;">Tools: SQL (SQLite) &middot; Python (pandas, Matplotlib, Folium) &middot; Jupyter</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="project">
         <h2>Basketball Recruiting Decision Tool (AHP)</h2>
         <div class="project-meta">Operations Research (IME 305) · Cal Poly SLO · Team Final Project · 03/2026 to 05/2026</div>
 
