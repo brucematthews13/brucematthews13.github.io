@@ -462,3 +462,9 @@ figure.narrow { max-width:560px; }
 .tag { border-radius:2px; }
 @media (max-width:1000px) and (min-width:801px) { .work-grid { grid-template-columns:repeat(2,1fr); } }
 @media (max-width:600px) { .case .stat-row { grid-template-columns:1fr; } }
+
+main .container > .section:first-child { margin-top:0; }
+.card { overflow-wrap:anywhere; }
+.card-grid { grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); }
+.case ul + p { margin-top:20px; }
+@media (max-width:380px) { .card-grid { grid-template-columns:1fr; } }
