@@ -468,3 +468,5 @@ main .container > .section:first-child { margin-top:0; }
 .card-grid { grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); }
 .case ul + p { margin-top:20px; }
 @media (max-width:380px) { .card-grid { grid-template-columns:1fr; } }
+
+.hero h1.long { font-size:clamp(1.7rem, 3.2vw, 2.4rem); line-height:1.18; }
