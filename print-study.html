@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Print Strength Study | Bruce Matthews</title>
+<meta name="description" content="A designed experiment on how print orientation and layer height affect 3D-printed bar strength.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3D Print Strength Study | Bruce Matthews">
+<meta property="og:description" content="A designed experiment on how print orientation and layer height affect 3D-printed bar strength.">
+<meta property="og:url" content="https://brucematthews13.github.io/print-study.html">
+<meta property="og:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D Print Strength Study | Bruce Matthews">
+<meta name="twitter:description" content="A designed experiment on how print orientation and layer height affect 3D-printed bar strength.">
+<meta name="twitter:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="site-name" href="index.html">Bruce Matthews</a>
+    <nav class="site-nav"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <p class="back"><a href="projects.html">&larr; All projects</a></p>
+    <h1>3D print strength study</h1>
+    <p class="lede">Do print orientation and layer height change how strong and stiff a 3D-printed bar is?</p>
+    <dl class="title-block"><div><dt>Course</dt><dd>IME 3326, Quality Control</dd></div><div><dt>Team</dt><dd>4 students</dd></div><div><dt>Date</dt><dd>Fall 2026</dd></div><div><dt>My work</dt><dd>Experiment design, printing, testing, ANOVA</dd></div></dl>
+
+    <section class="split">
+      <div>
+        <h2>Method</h2>
+        <ul class="bullets">
+          <li>Printed 16 bars across two orientations (longitudinal, transverse) and two layer heights (0.08 mm, 0.28 mm).</li>
+          <li>Measured bending deflection of 8 bars under a fixed 1,074 g load.</li>
+          <li>Pulled the other 8 to failure on a Shimadzu tensile tester.</li>
+          <li>Ran two-way ANOVA on both responses and checked residual normality.</li>
+        </ul>
+      </div>
+      <figure><img src="assets/photos/tensile-tester.jpg" width="900" height="1124" alt="A printed bar held in the grips of a Shimadzu tensile testing machine"><figcaption>Tensile test on the Shimadzu AGS-X</figcaption></figure>
+    </section>
+
+    <section class="section">
+      <h2>Results</h2>
+      <div class="stat-row">
+        <div class="stat"><span class="num">~2.7&times;</span><span class="label">stronger in tension, longitudinal vs. transverse</span></div>
+        <div class="stat"><span class="num">p = 0.001</span><span class="label">orientation effect on peak stress</span></div>
+        <div class="stat"><span class="num">p = 0.045</span><span class="label">orientation and layer height interaction</span></div>
+      </div>
+      <figure class="chart">
+        <picture><source media="(max-width: 600px)" srcset="assets/print-strength-interaction-mobile.png"><img src="assets/print-strength-interaction.png" alt="Longitudinal bars rise from 21.0 to 25.4 MPa as layer height increases, while transverse bars fall from 10.6 to 6.6 MPa."></picture>
+      </figure>
+      <p class="prose">Thicker layers weakened transverse bars but not longitudinal ones. Bending deflection showed no statistically significant effect.</p>
+      <figure><img src="assets/photos/test-bars.jpg" width="1600" height="960" alt="Eight numbered tensile bars after testing, most broken near one end" loading="lazy"><figcaption>The eight tensile bars after testing. Bar 11 slipped in the grips and was left out of the analysis.</figcaption></figure>
+    </section>
+
+    <section class="section">
+      <h2>What I'd change</h2>
+      <p class="prose">The sample was small, with two bars per condition per test. Next time I would size it with a power analysis and use dog-bone specimens so bars don't fail at the grips.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 Bruce Matthews</span>
+    <span><a href="contact.html">Get in touch</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

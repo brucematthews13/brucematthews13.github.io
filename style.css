@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
 /* ------------------------------------------------------
    Bruce Matthews — Portfolio
    Clean & minimal theme
@@ -391,3 +392,62 @@ footer.site-footer .container {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Engineering drawing redesign ---------- */
+@view-transition { navigation: auto; }
+:root { --bg:#f7f6f2; --border:#d9d8d0; --max-width:1080px; --mono:"IBM Plex Mono", ui-monospace, Consolas, monospace; }
+body { font-family:"IBM Plex Sans", -apple-system, "Segoe UI", sans-serif; font-size:1.02rem; }
+header.site-header { background:var(--bg); }
+.site-name, .nav-wrap a { letter-spacing:0; }
+h1 { font-size:clamp(2rem, 5vw, 3.2rem); line-height:1.08; letter-spacing:-0.025em; margin-bottom:20px; }
+h2 { font-size:1.35rem; }
+main { padding:64px 0 96px; }
+.section { margin:96px 0 0; }
+.label, .title-block dt, figcaption, .steps em { font-family:var(--mono); font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; color:var(--gold-text); }
+.lede { margin-bottom:28px; max-width:34em; }
+.prose, .split p, .about p { max-width:65ch; }
+.hero { display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center; }
+figure { margin:40px 0; }
+figure img { display:block; width:100%; height:auto; border:1px solid var(--border); }
+figcaption { color:var(--text-muted); text-transform:none; letter-spacing:0; margin-top:10px; }
+.hero-photo { margin:0; }
+.section-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; border-bottom:1px solid var(--accent); margin-bottom:28px; }
+.work-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.work-card { background:var(--surface); border:1px solid var(--border); color:var(--text); transition:border-color .2s, transform .2s; }
+.work-card:hover { text-decoration:none; border-color:var(--accent); transform:translateY(-3px); }
+.work-media { aspect-ratio:5/3; overflow:hidden; border-bottom:1px solid var(--border); }
+.work-media img { width:100%; height:100%; object-fit:cover; }
+.stat-tile { height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center; background:var(--accent); color:#fff; }
+.stat-tile span { font-size:3rem; font-weight:700; color:var(--gold); line-height:1.1; }
+.work-body { padding:20px; }
+.work-body p:last-child { margin:0; color:var(--text-muted); }
+.about { display:grid; grid-template-columns:1fr 2fr; gap:32px; border-top:1px solid var(--border); padding-top:40px; }
+.title-block { display:grid; grid-template-columns:repeat(4,1fr); margin:32px 0 0; border:1px solid var(--accent); background:var(--surface); }
+.title-block div { padding:12px 16px; border-left:1px solid var(--border); }
+.title-block div:first-child { border-left:0; }
+.title-block dd { margin:4px 0 0; font-weight:600; font-size:.95rem; line-height:1.4; }
+.split { display:grid; grid-template-columns:1.2fr .8fr; gap:56px; margin-top:64px; align-items:start; }
+.split figure { margin:0; }
+.split h2 + p { margin-bottom:0; }
+.split ul + h2 { margin-top:40px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:0; }
+.stat .label { display:block; font-family:inherit; text-transform:none; letter-spacing:0; color:var(--text-muted); font-size:.85rem; }
+.chart { background:#fff; border:1px solid var(--border); padding:16px; }
+.chart img { border:0; max-width:680px; margin:0 auto; }
+.btn { border-radius:2px; }
+.back { font-size:.9rem; }
+.steps { list-style:none; padding:0; margin:0; border-top:1px solid var(--border); }
+.steps li { display:flex; justify-content:space-between; gap:16px; padding:14px 0; border-bottom:1px solid var(--border); color:var(--text-muted); }
+.steps li.done, .steps li.now { color:var(--text); }
+.steps li.now { font-weight:600; }
+.steps em { font-style:normal; white-space:nowrap; }
+@media (max-width:800px) {
+  .hero, .split, .about, .work-grid { grid-template-columns:1fr; gap:32px; }
+  .title-block { grid-template-columns:1fr 1fr; }
+  .title-block div:nth-child(odd) { border-left:0; }
+  .title-block div:nth-child(n+3) { border-top:1px solid var(--border); }
+  .section { margin-top:64px; }
+  main { padding:40px 0 64px; }
+}
+@media (prefers-reduced-motion: reduce) { .work-card { transition:none; } .work-card:hover { transform:none; } html { scroll-behavior:auto; } }
+@media (max-width:480px) { .nav-wrap { padding:16px 20px; } nav.site-nav { width:100%; justify-content:space-between; gap:0; } nav.site-nav a { font-size:.85rem; } }
