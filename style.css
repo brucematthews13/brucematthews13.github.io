@@ -379,8 +379,15 @@ footer.site-footer .container {
 
 .project figure img {
   display: block;
-  max-width: 100%;
+  width: 100%;
+  max-width: 680px;
   height: auto;
   margin: 0 auto;
   border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .stat-row {
+    grid-template-columns: 1fr;
+  }
 }
