@@ -451,3 +451,14 @@ figcaption { color:var(--text-muted); text-transform:none; letter-spacing:0; mar
 }
 @media (prefers-reduced-motion: reduce) { .work-card { transition:none; } .work-card:hover { transform:none; } html { scroll-behavior:auto; } }
 @media (max-width:480px) { .nav-wrap { padding:16px 20px; } nav.site-nav { width:100%; justify-content:space-between; gap:0; } nav.site-nav a { font-size:.85rem; } }
+
+.case { max-width:46em; margin-top:48px; }
+.case h3 { margin-top:36px; }
+.case .stat-row { grid-template-columns:repeat(3,1fr); }
+.case figure picture img, .case figure img { max-width:100%; }
+.tools { color:var(--text-muted); font-size:.9rem; border-top:1px solid var(--border); padding-top:16px; margin-top:40px; }
+figure.narrow { max-width:560px; }
+.card, .skill-group { border-radius:0; }
+.tag { border-radius:2px; }
+@media (max-width:1000px) and (min-width:801px) { .work-grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:600px) { .case .stat-row { grid-template-columns:1fr; } }

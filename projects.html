@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projects — Bruce Matthews</title>
-<meta name="description" content="Featured engineering and data analytics projects by Bruce Matthews.">
+<title>Projects | Bruce Matthews</title>
+<meta name="description" content="Projects in data, process improvement, testing, and design.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="shortcut icon" href="assets/favicon.ico">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Projects — Bruce Matthews">
-<meta property="og:description" content="Featured engineering and data analytics projects by Bruce Matthews.">
+<meta property="og:title" content="Projects | Bruce Matthews">
+<meta property="og:description" content="Projects in data, process improvement, testing, and design.">
 <meta property="og:url" content="https://brucematthews13.github.io/projects.html">
 <meta property="og:image" content="https://brucematthews13.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Projects — Bruce Matthews">
-<meta name="twitter:description" content="Featured engineering and data analytics projects by Bruce Matthews.">
+<meta name="twitter:title" content="Projects | Bruce Matthews">
+<meta name="twitter:description" content="Projects in data, process improvement, testing, and design.">
 <meta name="twitter:image" content="https://brucematthews13.github.io/assets/og-image.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -27,284 +27,37 @@
 <header class="site-header">
   <div class="nav-wrap">
     <a class="site-name" href="index.html">Bruce Matthews</a>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="experience.html">Experience</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="skills.html">Skills</a>
-      <a href="resume.html">Resume</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <nav class="site-nav"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
   </div>
 </header>
 
 <main>
   <div class="container">
 
-    <section class="section">
-      <p class="eyebrow">Case Studies</p>
-      <h1>Projects</h1>
-      <p class="lede">Selected engineering and consulting work from coursework and student consulting.</p>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>Sequel Tea — Business Analytics &amp; Dashboard</h2>
-        <div class="project-meta">
-          Systems Optimization Club (Cal Poly SLO) · Project Lead · Team of 5 · 10/2025 to 05/2026
-        </div>
-
-        <p>
-          Sequel Tea, a boba tea shop with a new on-campus store, needed a way to actually see how the
-          business was performing &mdash; instead of retyping sales numbers into spreadsheets by hand every day.
-          I led a 5-person student consulting team to design and build a live analytics dashboard that pulls
-          directly from the store's point-of-sale systems.
-        </p>
-
-        <h3>The problem</h3>
-        <p>
-          Sales and financial data came from two disconnected sources &mdash; Grubhub (online orders) and
-          Micros (in-store POS) &mdash; and had to be manually entered and charted, taking roughly 10 minutes
-          per update with limited, inconsistent visuals and no automated reporting.
-        </p>
-
-        <h3>What I built (with my team)</h3>
-        <p>
-          As project lead and primary client contact, I coordinated requirements gathering and stakeholder
-          meetings with Sequel Tea, then directed the design of:
-        </p>
-        <ul class="bullets">
-          <li>An automated ETL data pipeline (Google Apps Script) that detects, parses, and loads Grubhub
-          and Micros CSV exports every night &mdash; with error handling that routes bad files to a review
-          folder instead of silently failing.</li>
-          <li>Three live Google Data Studio dashboards: <strong>Sales</strong> (channel mix, daily/weekly
-          trends, category breakdowns), <strong>Financial</strong> (revenue, COGS %, labor %, revenue per
-          labor hour), and <strong>Inventory</strong> (ingredient usage, week-over-week comparisons,
-          restocking signals).</li>
-          <li>A COGS and ingredient-consumption calculator that derives material costs and usage straight
-          from sales data and recipes, instead of requiring manual tracking.</li>
-          <li>A 25-page user guide documenting how to operate, maintain, and troubleshoot the entire system
-          for non-technical staff.</li>
-        </ul>
-
-        <h3>Results</h3>
-        <div class="stat-row">
-          <div class="stat"><span class="num">98%</span><span class="label">reduction in data-processing time</span></div>
-          <div class="stat"><span class="num">~10 sec</span><span class="label">vs. ~10 min manual entry, per update</span></div>
-          <div class="stat"><span class="num">3</span><span class="label">live dashboards shipped (sales, financial, inventory)</span></div>
-        </div>
-
-        <blockquote>
-          &ldquo;More than just a time difference, because the data in those 10 minutes is nowhere near as
-          comprehensive.&rdquo; &mdash; Justin Chan, Sequel Tea
-        </blockquote>
-
-        <p>
-          Beyond the time savings, the dashboards gave ownership faster access to decision-relevant metrics
-          for staffing, inventory, and pricing, and set up the data pipeline to scale as Sequel Tea expands to
-          new locations.
-        </p>
-
-        <h3>What I learned</h3>
-        <p>
-          Scoping a project so it stays achievable and genuinely useful matters more than adding features;
-          tailoring technical explanations to a non-technical audience (and scheduling regular client
-          check-ins) made the difference between a dashboard that looked good and one the client actually
-          adopted.
-        </p>
-
-        <p class="project-meta" style="margin-top:20px;">Tools: Google Data Studio · Google Sheets · Apps Script (JavaScript) · Grubhub &amp; Micros POS data</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>3D Print Strength Study: A Designed Experiment</h2>
-        <div class="project-meta">Statistical Decision-Making &amp; Quality Control (IME 3326) &middot; Cal Poly SLO &middot; Team of 4 &middot; Fall 2026</div>
-
-        <p>
-          Do print orientation and layer height change how strong and stiff a 3D-printed bar is? Our team
-          tested it with a two-factor, two-level experiment. I worked on the experiment design, printing,
-          bend and tensile testing, and the ANOVA.
-        </p>
-
-        <h3>The method</h3>
-        <ul class="bullets">
-          <li>Printed 16 rectangular bars across two orientations (longitudinal, transverse) and two layer
-          heights (0.08 mm, 0.28 mm).</li>
-          <li>Measured bending deflection under a fixed 1,074 g load on 8 bars.</li>
-          <li>Pulled the other 8 to failure on a Shimadzu tensile tester.</li>
-          <li>Ran two-way ANOVA on both responses and checked residual normality.</li>
-        </ul>
-
-        <h3>Results</h3>
-        <div class="stat-row">
-          <div class="stat"><span class="num">~2.7&times;</span><span class="label">stronger in tension: longitudinal vs. transverse</span></div>
-          <div class="stat"><span class="num">p = 0.001</span><span class="label">effect of print orientation on peak stress</span></div>
-          <div class="stat"><span class="num">p = 0.045</span><span class="label">orientation and layer height interaction</span></div>
-        </div>
-
-        <figure>
-          <picture>
-            <source media="(max-width: 600px)" srcset="assets/print-strength-interaction-mobile.png">
-            <img src="assets/print-strength-interaction.png" alt="Line chart of mean peak tensile stress. Longitudinal bars rise from 21.0 to 25.4 MPa as layer height goes from 0.08 to 0.28 mm, while transverse bars fall from 10.6 to 6.6 MPa.">
-          </picture>
-        </figure>
-
-        <p>
-          Thicker layers weakened transverse bars but not longitudinal ones. Bending deflection showed no
-          statistically significant effect.
-        </p>
-
-        <h3>Limitations</h3>
-        <p>
-          The sample was small (two bars per condition per test, and one tensile bar was excluded after it
-          slipped in the grips). Next time I would size the sample with a power analysis and use dog-bone
-          specimens.
-        </p>
-
-        <p class="project-meta" style="margin-top:20px;">Methods and tools: Design of experiments &middot; Two-way ANOVA &middot; Tensile testing &middot; 3D printing &middot; Bluebeam Revu</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>NYC Motor Vehicle Collision Analysis</h2>
-        <div class="project-meta">Data Analytics &amp; Database Management (IME 2212) &middot; Cal Poly SLO &middot; Team of 3 &middot; Fall 2026</div>
-
-        <p>
-          Where, when, and why do crashes happen in New York City, and who gets hurt? We built a database
-          from NYC Open Data to find out. I worked on data cleaning and the database, SQL queries, charts
-          and maps, and the final report and presentation.
-        </p>
-
-        <h3>What we built</h3>
-        <ul class="bullets">
-          <li>A three-table SQLite database (crashes, vehicles, people) covering January 2025: 6,482
-          crashes, 12,830 vehicles, and 22,165 people.</li>
-          <li>Cleaning steps for missing values, malformed zip codes, invalid ages, and out-of-city
-          coordinates.</li>
-          <li>SQL analysis with joins and subqueries, visualized in Python.</li>
-        </ul>
-
-        <h3>Findings</h3>
-        <div class="stat-row">
-          <div class="stat"><span class="num">63%</span><span class="label">of crashes with a recorded borough were in Brooklyn or Queens</span></div>
-          <div class="stat"><span class="num">11 of 16</span><span class="label">people killed were pedestrians</span></div>
-          <div class="stat"><span class="num">77%</span><span class="label">of bikes in crashes had a rider hurt, vs. 19% of sedans with an occupant hurt</span></div>
-        </div>
-
-        <figure>
-          <picture>
-            <source media="(max-width: 600px)" srcset="assets/nyc-vehicle-type-injuries-mobile.png">
-            <img src="assets/nyc-vehicle-type-injuries.png" alt="Bar chart of the share of vehicles with an injured or killed occupant by vehicle type. Bikes, e-scooters, mopeds and e-bikes are near 70 percent or higher; enclosed vehicles are under 20 percent.">
-          </picture>
-        </figure>
-
-        <p>
-          The data covers one month and only police-reported crashes, so it can't show seasonal trends.
-        </p>
-
-        <p class="project-meta" style="margin-top:20px;">Tools: SQL (SQLite) &middot; Python (pandas, Matplotlib, Folium) &middot; Jupyter</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>Basketball Recruiting Decision Tool (AHP)</h2>
-        <div class="project-meta">Operations Research (IME 305) · Cal Poly SLO · Team Final Project · 03/2026 to 05/2026</div>
-
-        <p>
-          Built a decision-support tool for a team final project: a coaching staff describes the kind of
-          player they need &mdash; position, scenario, and which traits matter most &mdash; and the model
-          returns a ranked list of the best-fit candidates from a pool of real Division I players.
-        </p>
-
-        <h3>The method</h3>
-        <p>
-          The core challenge is that "what makes a good fit" is subjective and multi-dimensional &mdash; a
-          team needing a rebounder values different things than one needing a scorer. We used the
-          <strong>Analytical Hierarchy Process (AHP)</strong> to turn those subjective priorities into
-          objective numeric weights, using pairwise comparison matrices (Saaty's 1&ndash;9 preference scale)
-          across six criteria: scoring efficiency, offensive impact, rebounding, defensive impact, basketball
-          IQ, and physical profile.
-        </p>
-
-        <h3>What the model does</h3>
-        <ul class="bullets">
-          <li>Pulls real season and combine data for ~78 Division I players &mdash; shooting efficiency,
-          plus/minus, rebound rate, steal % + block %, assist/turnover ratio, and physical measurables like
-          vertical leap and lane agility time.</li>
-          <li>Normalizes every metric onto a common 0&ndash;1 scale (using each metric's max/min/span) so
-          stats with completely different units can be fairly compared side by side.</li>
-          <li>Combines the normalized player data with the AHP-derived criteria weights to compute a single
-          composite fit score per player.</li>
-          <li>Ranks all candidates by that score and surfaces the top matches for the specified positional
-          need and scenario.</li>
-        </ul>
-
-        <p>
-          Beyond basketball, this is the same structure used for real business decisions with competing,
-          hard-to-compare criteria &mdash; vendor selection, hiring, or sourcing decisions &mdash; which is
-          why AHP is a standard operations research and consulting tool, not just a sports analytics one.
-        </p>
-
-        <p class="project-meta" style="margin-top:20px;">Tools: Microsoft Excel (AHP pairwise weighting, data normalization, composite scoring)</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>5S Process Improvement Project</h2>
-        <div class="project-meta">Cal Poly SLO · Team Project · 11/2025</div>
-
-        <p>
-          Applied the 5S methodology (Sort, Set in Order, Shine, Standardize, Sustain) to analyze and redesign
-          Cal Poly's university housing room-change process, run through the StarRez housing platform.
-        </p>
-
-        <h3>The problem</h3>
-        <p>
-          Housing staff had to manually pull availability reports out of StarRez, clean and sort the data in
-          Excel, and hand-compare it against each student's room preferences before approving a change &mdash;
-          a slow, fully manual matching process with no automation.
-        </p>
-
-        <h3>Recommendations by category</h3>
-        <ul class="bullets">
-          <li><strong>Sort:</strong> use StarRez's built-in Auto-Allocate feature to automatically match
-          available rooms against student-requested rooms/buildings, removing the need to manually
-          cross-reference spreadsheets.</li>
-          <li><strong>Set in Order:</strong> add an automated notification/email step so staff are alerted
-          exactly when a request needs their action, on top of StarRez's existing status-tracking tabs.</li>
-          <li><strong>Shine:</strong> keep submitted requests moved into "offered" status on a fixed weekly
-          cadence, so the queue stays clean before the next round of changes is processed.</li>
-          <li><strong>Standardize:</strong> formalize the already-consistent weekly process into a documented
-          schedule of roles and responsibilities.</li>
-          <li><strong>Sustain:</strong> post visual workflow references and build a standardized training
-          path for new staff, so the process holds up as people rotate through the role.</li>
-        </ul>
-
-        <p>
-          We benchmarked the recommendation against real hospitality-industry 5S rollouts &mdash; including a
-          resort that used 5S to shorten housekeeping turnover times and a hotel that cut room-cleaning time by
-          40% &mdash; to ground the proposal in results other organizations had actually achieved with the same
-          methodology.
-        </p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="project">
-        <h2>Hands-on engineering builds</h2>
-        <div class="project-meta">Cal Poly SLO — coursework</div>
-        <ul class="bullets">
-          <li><strong>Prism LED (PCB electronics):</strong> assembly, soldering, and multimeter-based testing.</li>
-          <li><strong>Air motor assembly:</strong> precision-machined (manual lathe, CNC mill) and
-          SolidWorks-designed, tested to approximately 1,300 RPM.</li>
-        </ul>
-      </div>
-    </section>
+    <h1>Projects</h1>
+    <p class="lede">Data, process, and hands-on work from class, clubs, and consulting.</p>
+    <div class="work-grid"><a class="work-card" href="sequel-tea.html">
+          <div class="work-media"><div class="stat-tile"><span>98%</span>less data-processing time</div></div>
+          <div class="work-body"><p class="label">Team lead</p><h3>Sequel Tea dashboard</h3><p>A live analytics dashboard for a campus boba shop.</p></div>
+        </a><a class="work-card" href="print-study.html">
+          <div class="work-media"><img src="assets/photos/test-bars-card.jpg" alt="Tensile bars after testing" loading="lazy"></div>
+          <div class="work-body"><p class="label">Designed experiment</p><h3>3D print strength study</h3><p>How print orientation and layer height affect strength.</p></div>
+        </a><a class="work-card" href="putter.html">
+          <div class="work-media"><img src="assets/photos/putter-card.jpg" alt="Three putter prototypes" loading="lazy"></div>
+          <div class="work-body"><p class="label">In progress</p><h3>Golf putter</h3><p>Printed prototypes on the way to a milled aluminum head.</p></div>
+        </a><a class="work-card" href="nyc-collisions.html">
+          <div class="work-media"><img src="assets/photos/nyc-crash-map.jpg" alt="Map of New York City crashes" loading="lazy"></div>
+          <div class="work-body"><p class="label">Data analysis</p><h3>NYC collision analysis</h3><p>A SQL database of one month of crashes.</p></div>
+        </a><a class="work-card" href="recruiting-ahp.html">
+          <div class="work-media"><div class="stat-tile"><span>~78</span>players ranked</div></div>
+          <div class="work-body"><p class="label">Operations research</p><h3>Basketball recruiting tool</h3><p>Turning a coach's priorities into a ranked list.</p></div>
+        </a><a class="work-card" href="air-motor.html">
+          <div class="work-media"><img src="assets/photos/air-motor.jpg" alt="Machined air motor" loading="lazy"></div>
+          <div class="work-body"><p class="label">Hands-on build</p><h3>Air motor and electronics</h3><p>Machining, soldering, and testing.</p></div>
+        </a><a class="work-card" href="5s-housing.html">
+          <div class="work-media"><div class="stat-tile"><span>5S</span>room-change process</div></div>
+          <div class="work-body"><p class="label">Process improvement</p><h3>5S housing process</h3><p>Cutting manual matching out of room changes.</p></div>
+        </a></div>
 
   </div>
 </main>
