@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sequel Tea dashboard | Bruce Matthews</title>
+<meta name="description" content="A live analytics dashboard for a boba tea shop with a new on-campus store.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sequel Tea dashboard | Bruce Matthews">
+<meta property="og:description" content="A live analytics dashboard for a boba tea shop with a new on-campus store.">
+<meta property="og:url" content="https://brucematthews13.github.io/sequel-tea.html">
+<meta property="og:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sequel Tea dashboard | Bruce Matthews">
+<meta name="twitter:description" content="A live analytics dashboard for a boba tea shop with a new on-campus store.">
+<meta name="twitter:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="site-name" href="index.html">Bruce Matthews</a>
+    <nav class="site-nav"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <p class="back"><a href="projects.html">&larr; All projects</a></p>
+    <h1>Sequel Tea dashboard</h1>
+    <p class="lede">A live analytics dashboard for a boba tea shop with a new on-campus store.</p>
+    <dl class="title-block"><div><dt>Club</dt><dd>Systems Optimization Club</dd></div><div><dt>Role</dt><dd>Project lead, team of 5</dd></div><div><dt>Dates</dt><dd>10/2025 to 05/2026</dd></div><div><dt>Tools</dt><dd>Apps Script, Google Sheets, Data Studio</dd></div></dl>
+    
+    <article class="case">
+
+
+<p>
+          Sequel Tea, a boba tea shop with a new on-campus store, needed a way to actually see how the
+          business was performing, instead of retyping sales numbers into spreadsheets by hand every day.
+          I led a 5-person student consulting team to design and build a live analytics dashboard that pulls
+          directly from the store's point-of-sale systems.
+        </p>
+<h3>The problem</h3>
+<p>
+          Sales and financial data came from two disconnected sources, Grubhub (online orders) and
+          Micros (in-store POS), and had to be manually entered and charted, taking roughly 10 minutes
+          per update with limited, inconsistent visuals and no automated reporting.
+        </p>
+<h3>What I built (with my team)</h3>
+<p>
+          As project lead and primary client contact, I coordinated requirements gathering and stakeholder
+          meetings with Sequel Tea, then directed the design of:
+        </p>
+<ul class="bullets">
+<li>An automated ETL data pipeline (Google Apps Script) that detects, parses, and loads Grubhub
+          and Micros CSV exports every night, with error handling that routes bad files to a review
+          folder instead of silently failing.</li>
+<li>Three live Google Data Studio dashboards: <strong>Sales</strong> (channel mix, daily/weekly
+          trends, category breakdowns), <strong>Financial</strong> (revenue, COGS %, labor %, revenue per
+          labor hour), and <strong>Inventory</strong> (ingredient usage, week-over-week comparisons,
+          restocking signals).</li>
+<li>A COGS and ingredient-consumption calculator that derives material costs and usage straight
+          from sales data and recipes, instead of requiring manual tracking.</li>
+<li>A 25-page user guide documenting how to operate, maintain, and troubleshoot the entire system
+          for non-technical staff.</li>
+</ul>
+<figure><img src="assets/photos/sequel-pipeline.jpg" alt="Data pipeline: CSV files go into an import folder, are sorted by type and date, loaded into sheets, and bad files are sent to an error folder" loading="lazy"><figcaption>How a file moves through the pipeline</figcaption></figure>
+<figure class="narrow"><img src="assets/photos/sequel-dashboard.jpg" alt="Finished sales dashboard with charts and tables, blurred to protect client data" loading="lazy"><figcaption>The finished sales dashboard. Blurred to keep the client's numbers private.</figcaption></figure>
+<h3>Results</h3>
+<div class="stat-row">
+<div class="stat"><span class="num">98%</span><span class="label">reduction in data-processing time</span></div>
+<div class="stat"><span class="num">~10 sec</span><span class="label">vs. ~10 min manual entry, per update</span></div>
+<div class="stat"><span class="num">3</span><span class="label">live dashboards shipped (sales, financial, inventory)</span></div>
+</div>
+<blockquote>
+          “More than just a time difference, because the data in those 10 minutes is nowhere near as
+          comprehensive.”, Justin Chan, Sequel Tea
+        </blockquote>
+<p>
+          Beyond the time savings, the dashboards gave ownership faster access to decision-relevant metrics
+          for staffing, inventory, and pricing, and set up the data pipeline to scale as Sequel Tea expands to
+          new locations.
+        </p>
+<h3>What I learned</h3>
+<p>
+          Scoping a project so it stays achievable and genuinely useful matters more than adding features;
+          tailoring technical explanations to a non-technical audience (and scheduling regular client
+          check-ins) made the difference between a dashboard that looked good and one the client actually
+          adopted.
+        </p>
+<p class="tools">Tools: Google Data Studio · Google Sheets · Apps Script (JavaScript) · Grubhub &amp; Micros POS data</p>
+</article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 Bruce Matthews</span>
+    <span><a href="contact.html">Get in touch</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

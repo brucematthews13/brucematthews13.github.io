@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC collision analysis | Bruce Matthews</title>
+<meta name="description" content="Where, when, and why do crashes happen in New York City, and who gets hurt?">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NYC collision analysis | Bruce Matthews">
+<meta property="og:description" content="Where, when, and why do crashes happen in New York City, and who gets hurt?">
+<meta property="og:url" content="https://brucematthews13.github.io/nyc-collisions.html">
+<meta property="og:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NYC collision analysis | Bruce Matthews">
+<meta name="twitter:description" content="Where, when, and why do crashes happen in New York City, and who gets hurt?">
+<meta name="twitter:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="site-name" href="index.html">Bruce Matthews</a>
+    <nav class="site-nav"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <p class="back"><a href="projects.html">&larr; All projects</a></p>
+    <h1>NYC collision analysis</h1>
+    <p class="lede">Where, when, and why do crashes happen in New York City, and who gets hurt?</p>
+    <dl class="title-block"><div><dt>Course</dt><dd>IME 2212, Databases</dd></div><div><dt>Team</dt><dd>3 students</dd></div><div><dt>Date</dt><dd>Fall 2026</dd></div><div><dt>Tools</dt><dd>SQL, Python, Jupyter</dd></div></dl>
+    <figure class="chart"><img src="assets/photos/nyc-crash-map.jpg" alt="Map of January 2025 crash locations in New York City, colored by borough"><figcaption>Crash locations by borough, January 2025</figcaption></figure>
+    <article class="case">
+
+
+<p>We built a database
+          from NYC Open Data to find the answers. I worked on data cleaning and the database, SQL queries, charts
+          and maps, and the final report and presentation.
+        </p>
+<h3>What we built</h3>
+<ul class="bullets">
+<li>A three-table SQLite database (crashes, vehicles, people) covering January 2025: 6,482
+          crashes, 12,830 vehicles, and 22,165 people.</li>
+<li>Cleaning steps for missing values, malformed zip codes, invalid ages, and out-of-city
+          coordinates.</li>
+<li>SQL analysis with joins and subqueries, visualized in Python.</li>
+</ul>
+<h3>Findings</h3>
+<div class="stat-row">
+<div class="stat"><span class="num">63%</span><span class="label">of crashes with a recorded borough were in Brooklyn or Queens</span></div>
+<div class="stat"><span class="num">11 of 16</span><span class="label">people killed were pedestrians</span></div>
+<div class="stat"><span class="num">77%</span><span class="label">of bikes in crashes had a rider hurt, vs. 19% of sedans with an occupant hurt</span></div>
+</div>
+<figure>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/nyc-vehicle-type-injuries-mobile.png"/>
+<img alt="Bar chart of the share of vehicles with an injured or killed occupant by vehicle type. Bikes, e-scooters, mopeds and e-bikes are near 70 percent or higher; enclosed vehicles are under 20 percent." src="assets/nyc-vehicle-type-injuries.png"/>
+</picture>
+</figure>
+<p>
+          The data covers one month and only police-reported crashes, so it can't show seasonal trends.
+        </p>
+<p class="tools">Tools: SQL (SQLite) · Python (pandas, Matplotlib, Folium) · Jupyter</p>
+</article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 Bruce Matthews</span>
+    <span><a href="contact.html">Get in touch</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

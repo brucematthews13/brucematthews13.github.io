@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basketball recruiting tool | Bruce Matthews</title>
+<meta name="description" content="A model that ranks Division I players against what a coaching staff says it needs.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Basketball recruiting tool | Bruce Matthews">
+<meta property="og:description" content="A model that ranks Division I players against what a coaching staff says it needs.">
+<meta property="og:url" content="https://brucematthews13.github.io/recruiting-ahp.html">
+<meta property="og:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Basketball recruiting tool | Bruce Matthews">
+<meta name="twitter:description" content="A model that ranks Division I players against what a coaching staff says it needs.">
+<meta name="twitter:image" content="https://brucematthews13.github.io/assets/og-image.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="site-name" href="index.html">Bruce Matthews</a>
+    <nav class="site-nav"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <p class="back"><a href="projects.html">&larr; All projects</a></p>
+    <h1>Basketball recruiting tool</h1>
+    <p class="lede">A model that ranks Division I players against what a coaching staff says it needs.</p>
+    <dl class="title-block"><div><dt>Course</dt><dd>IME 305, Operations Research</dd></div><div><dt>Team</dt><dd>Final project</dd></div><div><dt>Dates</dt><dd>03/2026 to 05/2026</dd></div><div><dt>Tools</dt><dd>Excel, AHP</dd></div></dl>
+    
+    <article class="case">
+
+
+<p>
+          Built a decision-support tool for a team final project: a coaching staff describes the kind of
+          player they need, position, scenario, and which traits matter most, and the model
+          returns a ranked list of the best-fit candidates from a pool of real Division I players.
+        </p>
+<h3>The method</h3>
+<p>
+          The core challenge is that "what makes a good fit" is subjective and multi-dimensional, a
+          team needing a rebounder values different things than one needing a scorer. We used the
+          <strong>Analytical Hierarchy Process (AHP)</strong> to turn those subjective priorities into
+          objective numeric weights, using pairwise comparison matrices (Saaty's 1–9 preference scale)
+          across six criteria: scoring efficiency, offensive impact, rebounding, defensive impact, basketball
+          IQ, and physical profile.
+        </p>
+<h3>What the model does</h3>
+<ul class="bullets">
+<li>Pulls real season and combine data for ~78 Division I players, shooting efficiency,
+          plus/minus, rebound rate, steal % + block %, assist/turnover ratio, and physical measurables like
+          vertical leap and lane agility time.</li>
+<li>Normalizes every metric onto a common 0–1 scale (using each metric's max/min/span) so
+          stats with completely different units can be fairly compared side by side.</li>
+<li>Combines the normalized player data with the AHP-derived criteria weights to compute a single
+          composite fit score per player.</li>
+<li>Ranks all candidates by that score and surfaces the top matches for the specified positional
+          need and scenario.</li>
+</ul>
+<p>
+          Beyond basketball, this is the same structure used for real business decisions with competing,
+          hard-to-compare criteria, vendor selection, hiring, or sourcing decisions, which is
+          why AHP is a standard operations research and consulting tool, not just a sports analytics one.
+        </p>
+<p class="tools">Tools: Microsoft Excel (AHP pairwise weighting, data normalization, composite scoring)</p>
+</article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 Bruce Matthews</span>
+    <span><a href="contact.html">Get in touch</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
